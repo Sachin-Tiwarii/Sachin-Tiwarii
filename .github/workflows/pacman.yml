@@ -22,7 +22,32 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          output_path: dist
+
+      - name: Make contribution cells square
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          for file in Path("dist").glob("*.svg"):
+              svg = file.read_text(encoding="utf-8")
+
+              # Remove rounded corners from SVG rectangles
+              svg = re.sub(
+                  r'(<rect\b[^>]*?)\s+rx="[^"]*"',
+                  r'\1 rx="0"',
+                  svg
+              )
+              svg = re.sub(
+                  r'(<rect\b[^>]*?)\s+ry="[^"]*"',
+                  r'\1 ry="0"',
+                  svg
+              )
+
+              file.write_text(svg, encoding="utf-8")
+              print(f"Updated: {file}")
+
+          PY
 
       - name: Push Pacman graph to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

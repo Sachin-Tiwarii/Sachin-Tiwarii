@@ -102,11 +102,13 @@ I enjoy experimenting with new technologies, learning AI/ML , developing scalabl
 
 <div align="center">
 
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Sachin-Tiwarii&theme=github-dark-blue&hide_border=true&background=0D1117&ring=087F5B&fire=087F5B&currStreakLabel=087F5B&sideLabels=C9D1D9&dates=8B949E"
-    width="100%"
-    alt="GitHub Contributions, Current Streak and Longest Streak"
-  />
+
+<img
+  src="https://streak-stats.demolab.com/?user=Sachin-Tiwarii&theme=github-dark-blue&hide_border=true&background=0D1117&ring=087F5B&fire=087F5B&currStreakLabel=087F5B&sideLabels=C9D1D9&dates=8B949E"
+  width="100%"
+  alt="GitHub Contributions, Current Streak and Longest Streak"
+/>
+
 
 </div>
 
