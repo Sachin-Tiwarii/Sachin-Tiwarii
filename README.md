@@ -44,12 +44,11 @@ I enjoy experimenting with new technologies, learning AI/ML , developing scalabl
 
 <div align="center">
 
-  <img
-    src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph-dark.svg"
-    width="100%"
-    alt="Dark Pacman GitHub Contribution Arcade"
-  />
-
+ <img
+  src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph-dark.svg"
+  width="100%"
+  alt="Dark Pacman GitHub Contribution Arcade"
+/>
 </div>
 
 ---
