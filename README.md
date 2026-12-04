@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/main/assets/forest-waterfall-animated.webp"
+    src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/main/assets/forest-waterfall-animated-croped-1.webp"
     width="100%"
     alt="Forest Waterfall Animated Cover"
   />
