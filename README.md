@@ -1,3 +1,4 @@
+
 <!-- ==================== PROFILE COVER ==================== -->
 
 <div align="center">
@@ -17,11 +18,11 @@
 <h1><strong>SACHIN TIWARI</strong></h1>
 
 <p>
-  <img src="https://img.shields.io/badge/AI_ENGINEER-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9A6" alt="AI Engineer"/>
+  <img src="https://img.shields.io/badge/AI_ENGINEER-0D1117?style=for-the-badge&labelColor=0D1117&color=176B55" alt="AI Engineer"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/FULL_STACK_DEVELOPER-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9A6" alt="Full Stack Developer"/>
+  <img src="https://img.shields.io/badge/FULL_STACK_DEVELOPER-0D1117?style=for-the-badge&labelColor=0D1117&color=176B55" alt="Full Stack Developer"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/AI_%26_DATA_SCIENCE_STUDENT-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9A6" alt="AI and Data Science Student"/>
+  <img src="https://img.shields.io/badge/AI_%26_DATA_SCIENCE_STUDENT-0D1117?style=for-the-badge&labelColor=0D1117&color=176B55" alt="AI and Data Science Student"/>
 </p>
 
 <p>
@@ -40,47 +41,43 @@ I am a Computer Science student and an AI/ML developer. I love building smart we
 
 <h2 align="center">TECH STACK &amp; TOOLS</h2>
 
-<h3>Programming Languages</h3>
+<h3>&nbsp;&nbsp;Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts&perline=5" height="48" alt="Python, C++, C, JavaScript and TypeScript"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts&perline=4" height="48" alt="Python, C++, JavaScript and TypeScript"/>
 </p>
 
-<h3>Frontend Development</h3>
+<h3>&nbsp;&nbsp;Frontend Development</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&perline=6" height="48" alt="HTML, CSS, React, Next.js, Tailwind CSS and Vite"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&perline=5" height="48" alt="HTML, CSS, React, Tailwind CSS and Vite"/>
 </p>
 
-<h3>Backend Development</h3>
+<h3>&nbsp;&nbsp;Backend Development</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=3" height="48" alt="Node.js, Express and FastAPI"/>
 </p>
 
-<h3>Databases</h3>
+<h3>&nbsp;&nbsp;Databases</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&perline=3" height="48" alt="MongoDB, MySQL and SQLite"/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=2" height="48" alt="MongoDB and MySQL"/>
 </p>
 
-<h3>AI, Machine Learning &amp; Data Science</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn&perline=2" height="48" alt="TensorFlow and Scikit-learn"/>
-</p>
+<h3>&nbsp;&nbsp;AI, Machine Learning &amp; Data Science</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Agentic_AI-0D1117?style=for-the-badge&logo=openai&logoColor=00D9A6" alt="Agentic AI"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-0D1117?style=for-the-badge&logo=openai&logoColor=176B55" alt="Agentic AI"/>
 </p>
 
-<h3>Tools &amp; Platforms</h3>
+<h3>&nbsp;&nbsp;Tools &amp; Platforms</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,vercel&perline=7" height="48" alt="Git, GitHub, VS Code, Figma, Postman, Docker and Vercel"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel&perline=6" height="48" alt="Git, GitHub, VS Code, Figma, Postman and Vercel"/>
 </p>
 
 ---
@@ -92,7 +89,7 @@ I am a Computer Science student and an AI/ML developer. I love building smart we
 <div align="center">
 
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Sachin-Tiwarii&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&sideLabels=C9D1D9&dates=8B949E"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Sachin-Tiwarii&theme=github-dark-blue&hide_border=true&background=0D1117&ring=176B55&fire=176B55&currStreakLabel=176B55&sideLabels=C9D1D9&dates=8B949E"
     width="100%"
     alt="GitHub Contributions and Streak Statistics"
   />
@@ -105,23 +102,13 @@ I am a Computer Science student and an AI/ML developer. I love building smart we
 
 <h2 align="center">CONTRIBUTION ARCADE</h2>
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph-dark.svg"
-  />
-
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph.svg"
-  />
-
+<div align="center">
   <img
-    src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph.svg"
+    src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph-dark.svg"
     width="100%"
-    alt="Pacman GitHub Contribution Arcade"
+    alt="Dark Pacman GitHub Contribution Arcade"
   />
-</picture>
+</div>
 
 ---
 
@@ -137,7 +124,7 @@ I am a Computer Science student and an AI/ML developer. I love building smart we
       alt="GitHub"
     />
   </a>
-
+  &nbsp;
   <a href="https://www.linkedin.com/" target="_blank">
     <img
       src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
@@ -158,7 +145,7 @@ I am a Computer Science student and an AI/ML developer. I love building smart we
 <!-- ==================== FOOTER ==================== -->
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9A6,100:0D1117&height=120&section=footer"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:176B55,100:0D1117&height=120&section=footer"
   width="100%"
   alt="Footer"
 />
