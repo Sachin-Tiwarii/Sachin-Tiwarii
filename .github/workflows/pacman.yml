@@ -17,38 +17,44 @@ jobs:
     timeout-minutes: 20
 
     steps:
+      # 1. Generate Pacman contribution graph
       - name: Generate Pacman contribution graph
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Make contribution cells square
+      # 2. Make contribution boxes square
+      - name: Remove rounded corners from contribution boxes
         run: |
           python3 - <<'PY'
-          import re
           from pathlib import Path
+          import re
 
-          for file in Path("dist").glob("*.svg"):
+          for file in Path("dist").rglob("*.svg"):
               svg = file.read_text(encoding="utf-8")
 
-              # Remove rounded corners from SVG rectangles
+              # Remove SVG rectangle corner radius attributes
               svg = re.sub(
-                  r'(<rect\b[^>]*?)\s+rx="[^"]*"',
-                  r'\1 rx="0"',
-                  svg
+                  r"""\s+(?:rx|ry)\s*=\s*("[^"]*"|'[^']*')""",
+                  "",
+                  svg,
+                  flags=re.IGNORECASE
               )
+
+              # Remove corner radius declarations inside inline styles
               svg = re.sub(
-                  r'(<rect\b[^>]*?)\s+ry="[^"]*"',
-                  r'\1 ry="0"',
+                  r"""(?i)(?:rx|ry)\s*:\s*[^;"}]+;?""",
+                  "",
                   svg
               )
 
               file.write_text(svg, encoding="utf-8")
-              print(f"Updated: {file}")
+              print(f"Processed: {file}")
 
           PY
 
+      # 3. Publish updated animation
       - name: Push Pacman graph to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
