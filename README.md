@@ -34,7 +34,7 @@
 
 I'm a Computer Science student and Full-Stack Developer passionate about AI/ML, currently exploring intelligent technologies and building modern web applications that turn innovative ideas into real-world solutions.
 
-I enjoy experimenting with new technologies, training machine learning models, developing scalable applications, and continuously pushing my skills to create meaningful digital experiences.
+I enjoy experimenting with new technologies, learning AI/ML , developing scalable applications, and continuously pushing my skills to create meaningful digital experiences.
 
 ---
 
@@ -125,7 +125,7 @@ I enjoy experimenting with new technologies, training machine learning models, d
     />
   </a>
 
-  <a href="https://www.linkedin.com/" target="_blank">
+  <a href="https://www.linkedin.com/in/sachin-tiwari7/" target="_blank">
     <img
       src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn"
