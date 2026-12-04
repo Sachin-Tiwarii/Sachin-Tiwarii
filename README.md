@@ -1,9 +1,8 @@
-
 <!-- ==================== PROFILE COVER ==================== -->
 
 <div align="center">
   <img
-    src="https://res.cloudinary.com/v62obuhu/image/upload/v1796413127/forest-waterfall-animated.webp"
+    src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/main/assets/forest-waterfall-animated.webp"
     width="100%"
     alt="Forest Waterfall Animated Cover"
   />
@@ -39,6 +38,22 @@ I enjoy experimenting with new technologies, training machine learning models, d
 
 ---
 
+<!-- ==================== PACMAN CONTRIBUTION ARCADE ==================== -->
+
+<h2 align="center">CONTRIBUTION ARCADE</h2>
+
+<div align="center">
+
+  <img
+    src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph-dark.svg"
+    width="100%"
+    alt="Dark Pacman GitHub Contribution Arcade"
+  />
+
+</div>
+
+---
+
 <!-- ==================== TECH STACK ==================== -->
 
 <h2 align="center">TECH STACK &amp; TOOLS</h2>
@@ -70,7 +85,9 @@ I enjoy experimenting with new technologies, training machine learning models, d
 <h3>&nbsp;&nbsp;AI, Machine Learning &amp; Data Science</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,pytorch&perline=3" height="38" alt="NumPy, Pandas and PyTorch"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="25" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="25" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white" height="25" alt="Machine Learning"/>
 </p>
 
 <h3>&nbsp;&nbsp;Tools &amp; Platforms</h3>
@@ -81,30 +98,14 @@ I enjoy experimenting with new technologies, training machine learning models, d
 
 ---
 
-<!-- ==================== GITHUB CONTRIBUTIONS ==================== -->
+<!-- ==================== GITHUB STREAK ==================== -->
 
 <div align="center">
 
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=Sachin-Tiwarii&theme=github-dark-blue&hide_border=true&background=0D1117&ring=087F5B&fire=087F5B&currStreakLabel=087F5B&sideLabels=C9D1D9&dates=8B949E"
     width="100%"
-    alt="GitHub Total Contributions, Current Streak and Longest Streak"
-  />
-
-</div>
-
----
-
-<!-- ==================== PACMAN CONTRIBUTION ARCADE ==================== -->
-
-<h2 align="center">CONTRIBUTION ARCADE</h2>
-
-<div align="center">
-
-  <img
-    src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph-dark.svg"
-    width="100%"
-    alt="Dark Pacman GitHub Contribution Arcade"
+    alt="GitHub Contributions, Current Streak and Longest Streak"
   />
 
 </div>
