@@ -2,157 +2,163 @@
 
 <div align="center">
   <img
-    src="https://res.cloudinary.com/v62obuhu/image/upload/c_fill,w_1600,h_320,g_center/v1796413127/forest-waterfall-animated.webp"
+    src="https://res.cloudinary.com/v62obuhu/image/upload/c_fill,w_1600,h_380,g_center/v1796413127/forest-waterfall-animated.webp"
     width="100%"
     alt="Forest Waterfall Animated Cover"
   />
 </div>
 
-\<!-- ==================== INTRODUCTION ==================== -->
+<!-- ==================== INTRODUCTION ==================== -->
 
-\<br/>
+<br/>
 
-\<div align="center">
+<div align="center">
 
-\<h1>\<strong>SACHIN TIWARI\</strong>\</h1>
+<h1><strong>SACHIN TIWARI</strong></h1>
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/AI_ENGINEER-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9A6](https://img.shields.io/badge/AI_ENGINEER-0D1117?style=for-the-badge\&labelColor=0D1117\&color=00D9A6)" alt="AI Engineer"/>
-&#x20; \&nbsp;
-&#x20; \<img src="[https://img.shields.io/badge/FULL_STACK_DEVELOPER-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9A6](https://img.shields.io/badge/FULL_STACK_DEVELOPER-0D1117?style=for-the-badge\&labelColor=0D1117\&color=00D9A6)" alt="Full Stack Developer"/>
-&#x20; \&nbsp;
-&#x20; \<img src="[https://img.shields.io/badge/AI\_%26_DATA_SCIENCE_STUDENT-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9A6](https://img.shields.io/badge/AI_%26_DATA_SCIENCE_STUDENT-0D1117?style=for-the-badge\&labelColor=0D1117\&color=00D9A6)" alt="AI and Data Science Student"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/AI_ENGINEER-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9A6" alt="AI Engineer"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/FULL_STACK_DEVELOPER-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9A6" alt="Full Stack Developer"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/AI_%26_DATA_SCIENCE_STUDENT-0D1117?style=for-the-badge&labelColor=0D1117&color=00D9A6" alt="AI and Data Science Student"/>
+</p>
 
-\<p>
-&#x20; \<em>Turning ideas into intelligent, scalable and meaningful digital experiences.\</em>
-\</p>
+<p>
+  <em>Turning ideas into intelligent, scalable and meaningful digital experiences.</em>
+</p>
 
-\</div>
+</div>
 
-\<br/>
+<br/>
 
 I am a Computer Science student and an AI/ML developer. I love building smart web applications using React and FastAPI. I enjoy training AI models and creating software that helps solve real problems.
 
 ---
 
-\<!-- ==================== TECH STACK ==================== -->
+<!-- ==================== TECH STACK ==================== -->
 
-\<h2 align="center">TECH STACK & TOOLS\</h2>
+<h2 align="center">TECH STACK &amp; TOOLS</h2>
 
-\<h3>Programming Languages\</h3>
+<h3>Programming Languages</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,c,js,ts&perline=5](https://skillicons.dev/icons?i=python,cpp,c,js,ts\&perline=5)" height="48" alt="Programming Languages"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts&perline=5" height="48" alt="Python, C++, C, JavaScript and TypeScript"/>
+</p>
 
-\<h3>Frontend Development\</h3>
+<h3>Frontend Development</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&perline=6](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite\&perline=6)" height="48" alt="Frontend Technologies"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&perline=6" height="48" alt="HTML, CSS, React, Next.js, Tailwind CSS and Vite"/>
+</p>
 
-\<h3>Backend Development\</h3>
+<h3>Backend Development</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=3](https://skillicons.dev/icons?i=nodejs,express,fastapi\&perline=3)" height="48" alt="Backend Technologies"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=3" height="48" alt="Node.js, Express and FastAPI"/>
+</p>
 
-\<h3>Databases\</h3>
+<h3>Databases</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,sqlite&perline=3](https://skillicons.dev/icons?i=mongodb,mysql,sqlite\&perline=3)" height="48" alt="Databases"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&perline=3" height="48" alt="MongoDB, MySQL and SQLite"/>
+</p>
 
-\<h3>AI, Machine Learning & Data Science\</h3>
+<h3>AI, Machine Learning &amp; Data Science</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn&perline=2](https://skillicons.dev/icons?i=tensorflow,sklearn\&perline=2)" height="48" alt="AI and Machine Learning"/>
-&#x20; \<br/>\<br/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
-&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Machine Learning"/>
-&#x20; \<img src="[https://img.shields.io/badge/Agentic_AI-0D1117?style=for-the-badge&logo=openai&logoColor=00D9A6](https://img.shields.io/badge/Agentic_AI-0D1117?style=for-the-badge\&logo=openai\&logoColor=00D9A6)" alt="Agentic AI"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn&perline=2" height="48" alt="TensorFlow and Scikit-learn"/>
+</p>
 
-\<h3>Tools & Platforms\</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-0D1117?style=for-the-badge&logo=openai&logoColor=00D9A6" alt="Agentic AI"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,vercel&perline=7](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,vercel\&perline=7)" height="48" alt="Developer Tools"/>
-\</p>
+<h3>Tools &amp; Platforms</h3>
 
----
-
-\<!-- ==================== GITHUB CONTRIBUTIONS ==================== -->
-
-\<h2 align="center">GITHUB CONTRIBUTIONS\</h2>
-
-\<div align="center">
-
-\<img  src="[https://github-readme-streak-stats.herokuapp.com/?user=Sachin-Tiwarii&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&sideLabels=C9D1D9&dates=8B949E](https://github-readme-streak-stats.herokuapp.com/?user=Sachin-Tiwarii\&theme=github-dark-blue\&hide_border=true\&background=0D1117\&ring=00D9A6\&fire=00D9A6\&currStreakLabel=00D9A6\&sideLabels=C9D1D9\&dates=8B949E)"  width="85%"  alt="Total Contributions, Current Streak and Longest Streak" />
-
-\</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,vercel&perline=7" height="48" alt="Git, GitHub, VS Code, Figma, Postman, Docker and Vercel"/>
+</p>
 
 ---
 
-\<!-- ==================== PACMAN CONTRIBUTION ARCADE ==================== -->
+<!-- ==================== GITHUB CONTRIBUTIONS ==================== -->
 
-\<h2 align="center">CONTRIBUTION ARCADE\</h2>
+<h2 align="center">GITHUB CONTRIBUTIONS</h2>
 
-\<picture>
-&#x20; \<source
-&#x20;   media="(prefers-color-scheme: dark)"
-&#x20;   srcset="[https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph-dark.svg](https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph-dark.svg)"
-&#x20; />
+<div align="center">
 
-\<source
-&#x20;media="(prefers-color-scheme: light)"
-&#x20;srcset="[https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph.svg](https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph.svg)"
-/>
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Sachin-Tiwarii&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&sideLabels=C9D1D9&dates=8B949E"
+    width="100%"
+    alt="GitHub Contributions and Streak Statistics"
+  />
 
-\<img
-&#x20;src="[https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph.svg](https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph.svg)"
-&#x20;width="100%"
-&#x20;alt="Pacman GitHub Contribution Arcade"
-/>
-\</picture>
+</div>
 
 ---
 
-\<!-- ==================== CONNECT ==================== -->
+<!-- ==================== PACMAN CONTRIBUTION ARCADE ==================== -->
 
-\<h2 align="center">LET'S CONNECT\</h2>
+<h2 align="center">CONTRIBUTION ARCADE</h2>
 
-\<div align="center">
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph-dark.svg"
+  />
 
-&#x20; \<a href="[https://github.com/Sachin-Tiwarii](https://github.com/Sachin-Tiwarii)">
-&#x20;   \<img
-&#x20;     src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"
-&#x20;     alt="GitHub"
-&#x20;   />
-&#x20; \</a>
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph.svg"
+  />
 
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" target="\_blank">
-&#x20;   \<img
-&#x20;     src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"
-&#x20;     alt="LinkedIn"
-&#x20;   />
-&#x20; \</a>
+  <img
+    src="https://raw.githubusercontent.com/Sachin-Tiwarii/Sachin-Tiwarii/pacman-output/pacman-contribution-graph.svg"
+    width="100%"
+    alt="Pacman GitHub Contribution Arcade"
+  />
+</picture>
 
-\<br/>\<br/>
+---
 
-\<em>Always learning. Always building. Always improving.\</em>
+<!-- ==================== CONNECT ==================== -->
 
-&#x20; \<h3>Let's build something extraordinary!\</h3>
+<h2 align="center">LET'S CONNECT</h2>
 
-\</div>
+<div align="center">
 
-\<br/>
+  <a href="https://github.com/Sachin-Tiwarii">
+    <img
+      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub"
+    />
+  </a>
 
-\<!-- ==================== FOOTER ==================== -->
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn"
+    />
+  </a>
 
-\<img
-src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9A6,100:0D1117&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9A6,100:0D1117\&height=120\&section=footer)"
-width="100%"
-alt="Footer"
+  <br/><br/>
+
+  <em>Always learning. Always building. Always improving.</em>
+
+  <h3>Let's build something extraordinary!</h3>
+
+</div>
+
+<br/>
+
+<!-- ==================== FOOTER ==================== -->
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9A6,100:0D1117&height=120&section=footer"
+  width="100%"
+  alt="Footer"
 />
