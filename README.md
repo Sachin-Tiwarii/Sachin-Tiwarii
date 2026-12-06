@@ -32,9 +32,9 @@
 
 <br/>
 
-I'm a Computer Science student and Full-Stack Developer passionate about AI/ML, currently exploring intelligent technologies and building modern web applications that turn innovative ideas into real-world solutions.
+I'm a Computer Science student and Full-Stack Developer passionate about AI/ML, currently exploring new technologies and building modern web applications that turn innovative ideas into real-world solutions.
 
-I enjoy experimenting with new technologies, learning AI/ML , developing scalable applications, and continuously pushing my skills to create meaningful digital experiences.
+I enjoy experimenting with technologies, learning AI/ML , developing scalable applications, and continuously pushing my skills to create meaningful digital experiences.
 
 ---
 
